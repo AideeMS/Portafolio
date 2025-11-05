@@ -1,0 +1,266 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #0a0a0f;
+  color: #fff;
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  z-index: 100;
+}
+
+.logo {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.8em;
+  color: #b400ff;
+}
+
+.logo span {
+  color: #ff00ff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #b400ff;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #1a1a2e, #0a0a0f);
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2.5em;
+  color: #b400ff;
+  font-family: 'Orbitron', sans-serif;
+}
+
+/* ✨ Solo el texto dentro del <span> (Aidee Martinez Santiago) */
+.hero h2 span {
+  color: #c95cff;
+  text-shadow: 0 0 10px #c95cff, 0 0 20px #b400ff, 0 0 30px #c95cff;
+  animation: flicker 1.5s infinite alternate;
+}
+
+/* 💜 Animación de parpadeo lila */
+@keyframes flicker {
+  0%, 18%, 22%, 25%, 53%, 57%, 100% {
+    text-shadow:
+      0 0 5px #c95cff,
+      0 0 10px #b400ff,
+      0 0 20px #c95cff,
+      0 0 40px #b400ff;
+    opacity: 1;
+  }
+
+  20%, 24%, 55% {
+    text-shadow: none;
+    opacity: 0.8;
+  }
+}
+
+.hero p {
+  margin: 10px 0 20px;
+  color: #ddd;
+  font-size: 1.1em;
+}
+
+
+.btn {
+  background: linear-gradient(90deg, #b400ff, #d17eff);
+  color: #fff;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* ABOUT */
+.about {
+  padding: 100px 60px;
+  background-color: #111;
+  text-align: center;
+}
+
+.about-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.foto-aidee {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #b400ff;
+  box-shadow: 0 0 15px #b400ff, 0 0 30px #b400ff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.foto-aidee:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #b400ff, 0 0 45px #d17eff;
+}
+
+.about-text {
+  max-width: 600px;
+  color: #ddd;
+  line-height: 1.6;
+}
+
+.about-text h3 {
+  color: #b400ff;
+  margin-top: 15px;
+}
+
+.about-text ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about-text ul li {
+  margin-bottom: 8px;
+}
+
+/* PROJECTS */
+.projects {
+  padding: 100px 60px;
+  background-color: #0a0a0f;
+}
+
+.project-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  background: #111;
+  border: 2px solid #b400ff;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 20px #b400ff;
+}
+
+.project-card img {
+  width: 100%;
+  max-width: 400px;
+  object-fit: cover;
+}
+
+.project-info {
+  padding: 20px;
+  flex: 1;
+}
+
+/* CONTACT */
+.contact {
+  padding: 100px 60px;
+  background-color: #111;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+input, textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+}
+
+button {
+  background: linear-gradient(90deg, #b400ff, #d17eff);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #000;
+  border-top: 1px solid #222;
+  font-size: 0.9em;
+  color: #aaa;
+}
+
+.social-links {
+  margin-top: 20px;
+  line-height: 2;
+  font-size: 1.1em;
+}
+
+.social-links a {
+  color: #b400ff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.social-links a:hover {
+  color: #d17eff;
+  text-shadow: 0 0 10px #b400ff;
+}
